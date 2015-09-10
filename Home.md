@@ -1,3 +1,4 @@
 Welcome to the **CNVS** wiki!
 
-CNVS is a toolkit to visualize data variants.
+CNVS is a toolk to visualize data variants.
+By Computer Genome, CIPF in collaboration with CIBERER.
