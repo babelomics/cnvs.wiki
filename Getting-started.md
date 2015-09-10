@@ -1,4 +1,4 @@
-**Searching any variant**
+### **Searching any variant**
 The CNVS tool provides various search filters.
 1. Position: this filters have two possibilities:
     * Chromosomal Location: Region where narrow your search. Chromosome:Start-End. Ex.: 1:10004570-1004646
