@@ -1,10 +1,17 @@
 ## **Searching any variant**
+
+![alt](https://github.com/babelomics/cnvs/wiki/images/Manual1.png)
+
+To start using CNVS can access the CNVS web on this [link](http://bioinfo.cipf.es/apps-beta/cnvs/beta/).
+
 The CNVS tool provides various search filters.  
-1. Position: this filters have two possibilities:  
+1. Position: 
+	This filters have two possibilities:  
     *  Chromosomal Location: Region where narrow your search. Chromosome:Start-End. Ex.: 1:10004570-1004646.
 	*  Gene: Visualize a particular gene. If you want see more than one gene,separate them with commas. Ex.: BRCA2,FAT3  
 	
-2. Identifiers: this filters have two possibilities:  
+2. Identifiers: 
+	This filters have two possibilities:  
 	*  Code: Reference of the center.
 	*  Decipher Id: Decipher Identifier. Exists if the CNV exists int the BD.
 
@@ -22,12 +29,17 @@ The CNVS tool provides various search filters.
 
 9. Type of Sample: Blood, Amniotic Fluid, Chorionic villi, Tumour or Etc.
 
-10. Phenotyphe (HPO):
+10. Phenotyphe (HPO): Many of our samples contain the associated phenotypes. You can search for it to find the desired variation.
 
-11. Year of Birth:
+11. Year of Birth: This filter corresponds to the year of birth of the patient.
 
-12. Ethnic Group: Example: White Mediterranean
+12. Ethnic Group: Example: Ethnic group to which the patient belongs sequenced. Ex.White Mediterranean
 
-13. Geographic Origin:
+13. Geographic Origin: Although all our variants correspond to Spanish population, given our cultural diversity, samples include the country where the patient comes.
 
-![alt](https://github.com/babelomics/cnvs/wiki/images/Manual1.png)
+
+After inserting the ID and set the desired filter, you must press the "search" button to search. To reset the search parameters, you can press the "Clear" button.
+
+The search result is displayed in a result table (blue) and graphical display spaces (green).
+
+![alt](https://github.com/babelomics/cnvs/wiki/images/Manual9_zonasrect.png)
