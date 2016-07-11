@@ -30,4 +30,4 @@ The CNVS tool provides various search filters.
 
 13. Geographic Origin:
 
-![alt](/images/Manual1.png)
+![alt](https://github.com/babelomics/cnvs/wiki/images/Manual1.png)
