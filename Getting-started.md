@@ -9,7 +9,7 @@ The CNVS tool provides various search filters.
 	This filters have two possibilities:  
     *  Chromosomal Location: Region where narrow your search. Chromosome:Start-End. Ex.: 1:10004570-1004646.
 	*  Gene: Visualize a particular gene. If you want see more than one gene,separate them with commas. Ex.: BRCA2,FAT3  
-	
+
 2. Identifiers: 
 	This filters have two possibilities:  
 	*  Code: Reference of the center.
@@ -47,5 +47,21 @@ The search result is displayed in a result table (blue) and graphical display sp
 The table offers the possibility to close or minimize it by pressing the upper right of the same button. It also offers the possibility to increase or decrease the size of the columns.
 If you are interested in a CNV of those shown in the table, you can click on it to center the graphical display in the region where the CNV is located.
 
-![alt](https://github.com/babelomics/cnvs/wiki/images/Manual5_pinchatabla.png)
+![alt](https://github.com/babelomics/cnvs/wiki/images/Manual5_pincharentabla.png)
 
+The display table offers different display areas:
+* Karyotype:
+![alt](https://github.com/babelomics/cnvs/wiki/images/karyotype.png)
+* Chromosome: All human chromosomes are shown. the current display area is indicated by an orange line.
+![alt](https://github.com/babelomics/cnvs/wiki/images/cromosoma.png)
+* Gene overview: Region genes shown. This area is less than the area zoom genes. It is to have a global vision to the user that there are genes around.
+![alt](https://github.com/babelomics/cnvs/wiki/images/gene.png)
+* Sequence:
+![alt](https://github.com/babelomics/cnvs/wiki/images/sequence.png)
+* Gene:
+![alt](https://github.com/babelomics/cnvs/wiki/images/gene.png)
+* SNP:
+![alt](https://github.com/babelomics/cnvs/wiki/images/SNP.png)
+![alt](https://github.com/babelomics/cnvs/wiki/images/snphistograma.png)
+* CNVS:
+![alt](https://github.com/babelomics/cnvs/wiki/images/histograma.png)
