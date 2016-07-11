@@ -62,8 +62,9 @@ The display table offers different display areas:
 ![alt](https://github.com/babelomics/cnvs/wiki/images/gene.png)
 * SNP: SNP found in that region.
 ![alt](https://github.com/babelomics/cnvs/wiki/images/SNP.png)
+If the size of the region is no longer the snp grnade be displayed , if not a histogram of these .
 ![alt](https://github.com/babelomics/cnvs/wiki/images/snphistograma.png)
-* CNVS: Copy Number Variants found in the database for that region.
+* CNVS: This area has two parts: first a histogram showing the amount of features there of each type of CNV ; gain , lossh and neutral LOH , the second zone is the Copy Number Variants found in the database for that region.
 ![alt](https://github.com/babelomics/cnvs/wiki/images/histograma.png)
 
 When you mouse over the display area, an orange line follows you for the user to know which chromosome area is. If you hover your mouse over a feature, a tooltip with the information we have about it is displayed. If you want to view adjacent areas to which you checked, you can click and drag the mouse to see the left or right.
