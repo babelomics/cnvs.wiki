@@ -1,5 +1,6 @@
-Welcome to the **CNVS** wiki!
+![alt](https://github.com/babelomics/cnvs/wiki/images/Icono.png)Welcome to the **CNVS** wiki!
 
+![alt](https://github.com/babelomics/cnvs/wiki/images/Manual1.png)
 CNVS is a toolk to visualize data variants.
 
 Copy Number Variation Server is a suit of database, web services and interface web. The database contains data generated from different clinical and Spanish companies and 1000Genoma of CNV.

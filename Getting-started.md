@@ -1,6 +1,6 @@
 ## **Searching any variant**
 
-![alt](https://github.com/babelomics/cnvs/wiki/images/Manual1.png)
+![alt](https://github.com/babelomics/cnvs/wiki/images/Manual2.png)
 
 To start using CNVS can access the CNVS web on this [link](http://bioinfo.cipf.es/apps-beta/cnvs/beta/).
 
@@ -43,3 +43,9 @@ After inserting the ID and set the desired filter, you must press the "search" b
 The search result is displayed in a result table (blue) and graphical display spaces (green).
 
 ![alt](https://github.com/babelomics/cnvs/wiki/images/Manual9_zonasrect.png)
+
+The table offers the possibility to close or minimize it by pressing the upper right of the same button. It also offers the possibility to increase or decrease the size of the columns.
+If you are interested in a CNV of those shown in the table, you can click on it to center the graphical display in the region where the CNV is located.
+
+![alt](https://github.com/babelomics/cnvs/wiki/images/Manual5_pinchatabla.png)
+
