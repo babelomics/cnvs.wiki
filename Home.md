@@ -1,4 +1,4 @@
-![alt](https://github.com/babelomics/cnvs/wiki/images/Icono.png)Welcome to the **CNVS** wiki!
+Welcome to the **CNVS** ![alt](https://github.com/babelomics/cnvs/wiki/images/Icono.png) wiki!
 
 ![alt](https://github.com/babelomics/cnvs/wiki/images/Manual1.png)
 CNVS is a toolk to visualize data variants.
