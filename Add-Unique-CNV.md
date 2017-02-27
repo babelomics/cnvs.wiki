@@ -1,4 +1,5 @@
-# Add Unique CNV
+## Add Unique CNV
+
 
 Steps to follow:
 
@@ -51,3 +52,5 @@ If you see a bug in the cnv, click clean to clean the table and correct the affe
 
 5.- When you have added the cnvs you want in your add in your table, click "upload" to add them to the CNVServer database.
 ![alt](https://github.com/babelomics/cnvs/wiki/images/cnvunique_upload.png)
+
+***
