@@ -9,7 +9,7 @@ If you do not have an account but want to contribute to the project, please cont
 
 2.- After logging in, you will see a new button on the web "Add". Click on it to see the CNVS add area.
 
-
+![alt](https://github.com/babelomics/cnvs/wiki/images/cnvunique_add.png)
 On the left side of the screen you can see a menu that provides 3 options: "ADD CNV" to add a single cnv, "ADD MULTIPLE CNVS" to add multiple cnvs by reading from an excel file, and "SEE CNV ADDED" to see the cnvs that have been added. "Add cnv" is the option that is checked by default.
 
 3.- In order to add a CNV you only need to fill out the form. The following fields are required:
@@ -47,6 +47,7 @@ Optional fields:
 
 4.- After filling in the fields click on Add cnv now to add the CNV to the CNVS list to insert into the database.If you have filled in all the necessary fields, your CNV will be seen in the table below. 
 If you see a bug in the cnv, click clean to clean the table and correct the affected field in the form.
-
+![alt](https://github.com/babelomics/cnvs/wiki/images/cnvunique_pushadd.png)
 
 5.- When you have added the cnvs you want in your add in your table, click "upload" to add them to the CNVServer database.
+![alt](https://github.com/babelomics/cnvs/wiki/images/cnvunique_upload.png)
