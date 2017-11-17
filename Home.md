@@ -12,7 +12,7 @@ As the database is concerned, this contains the following main features:
 
 By Computer Genome, CIPF in collaboration with CIBERER.
 
-## Arquitecture
+## Architecture
 The CNVS has the following architecture:
 
 ![arquitecture](https://github.com/babelomics/cnvs/wiki/images/arquitecture.jpg)
