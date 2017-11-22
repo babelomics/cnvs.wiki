@@ -6,7 +6,7 @@ Steps to follow:
 1.- To add a CNV first you must log on to the web. 
 
 
-If you do not have an account but want to contribute to the project, please contact the team so that you can create one by writing to agallego@cipf.es indicating your name and organization.
+If you do not have an account but want to contribute to the project, please contact the team so that you can create one by writing to sgallego@gmail.com indicating your name and organization.
 
 2.- After logging in, you will see a new button on the web "Add". Click on it to see the CNVS add area.
 
